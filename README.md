@@ -1,3 +1,5 @@
+
+
 # Alexa Skill to display Lovelace dashboards on Echo Show
 
 This Alexa skill adds a voice command to open Lovelace dashboards on the Echo Show in the built-in Silk browser.
@@ -19,7 +21,7 @@ Alexa, tell dashboard viewer to open page <number>
 and a dashboard URL like
 
 ```html
-http://homeassistant.local:8123/dashboard-url
+http://homeassistant.local:8123/dashboard-url/
 ```
 
 When the skill is invoked, it uses the [OpenURL](https://developer.amazon.com/en-US/docs/alexa/alexa-presentation-language/apl-standard-commands-v1-5.html#open_url_command) APL command to open the page
